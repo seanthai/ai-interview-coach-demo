@@ -1,0 +1,28 @@
+{
+  "functions": [
+    {
+      "source": "functions/python",            
+      "codebase": "python-functions",   
+      "runtime": "python313",           
+      "ignore": [
+        "venv",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    },
+    {
+      "source": "functions/node",       
+      "codebase": "node-functions",     
+      "runtime": "nodejs20",            
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

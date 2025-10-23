@@ -1,0 +1,17 @@
+{
+  "name": "node-functions",
+  "version": "1.0.0",
+  "description": "Firebase Functions for Puppeteer PDF Generation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions:node-functions"
+  },
+  "dependencies": {
+    "chrome-aws-lambda": "^10.1.0",
+    "firebase-admin": "*",
+    "firebase-functions": "*",
+    "puppeteer-core": "^10.4.0"
+  }
+}
